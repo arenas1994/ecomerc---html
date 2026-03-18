@@ -1,54 +1,116 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>E-commerce Demo</title>
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-  <!-- Navbar -->
-  <nav class="navbar">
-    <h1 class="logo">Mi Tienda</h1>
-    <ul class="menu">
-      <li><a href="#">Inicio</a></li>
-      <li><a href="#">Productos</a></li>
-      <li><a href="#">Ofertas</a></li>
-      <li><a href="#">Contacto</a></li>
-    </ul>
-  </nav>
+  <header class="navbar">
+    <div class="titulo">Mi Tienda</div>
+    <nav class="menu-container">
+      <a class="menu-item">Inicio</a>
+      <a class="menu-item">Productos</a>
+      <a class="menu-item">Ofertas</a>
+      
+    </nav>
+  </header>
 
   <!-- Sección de productos -->
-  <div class="card">
-  <img src="img/cervezas.jpg" alt="cervezas nacionales" width="200">
-  <h2>cervezas nacionales</h2>
-  <p>Descripción breve del producto.</p>
-  <p>tomate una refrescante bebida y disfruta su sabor</p>
-  <span class="precio">$20.000</span>
-</div>
+  <main>
+    <div class="productos">
 
-<div class="card">
-  <img src="img/vinos.jpg" alt="vinos internacionales" width="200">
-  <h2>vinos internacionales</h2>
-  <p>Descripción breve del producto.</p>
-  <p>acompaña tus mejores momentos de tu vida y dale sabor</p>
-  <span class="precio">$35.000</span>
-</div>
+      <div class="card">
+        <img class="imagen" src="./img/stella-artois.png" alt="cervezasnacionales">
+        <h2 class="tarjeta-titulo">Cerveza Stella Artois x6 </h2>
+        <div>
+          300 ML
+        </div>
+        <div class="precio">
+          $20.000 COP
+        </div>
+        <button class="comprar">agregar al carrito</button>
+      </div>
 
+      <div class="card">
+        <img class="imagen" src="./img/buchanans de luke.png" alt="cervezasnacionales">
+        <h2 class="tarjeta-titulo">whisky buchanans</h2>
+        <div>
+          750 ml
+        </div>
+        <div class="precio">80.000
+
+        </div>
+        <button class="comprar">agregar al carrito</button>
+      </div>
+
+      <div class="card">
+        <img class="imagen" src="./img/vino la celia.png" alt="vinos">
+        <h2 class="tarjeta-titulo">vinos internacionales</h2>
+        <div>
+          750 ml
+        </div>
+        <div class="precio"> 200.000
+          Precio
+        </div>
+        <button class="comprar">agregar al carrito</button>
+      </div>
+
+      <div class="card">
+        <img class="imagen" src="./img/cristalinoañejo.png" alt="cervezasnacionales">
+        <h2 class="tarjeta-titulo">tequila 1800</h2>
+        <div>
+          750 ml
+        </div>
+        <div class="precio">235.000
+          Precio
+        </div>
+        <button class="comprar">agregar al carrito</button>
+      </div>
 <div class="card">
-  <img src="img/whisky.jpg" alt="whisky internacional" width="200">
-  <h2>internacionales</h2>
-  <p>Descripción breve del producto.</p>
-  <p>un toque fuerte pero de buen gusto para cada ocasion</p>
-  <span class="precio">$80.000</span>
-</div>
-  </section>
+        <img class="imagen" src="./img/ron zapaca.png" alt="cervezasnacionales">
+        <h2 class="tarjeta-titulo">tequila 1800</h2>
+        <div>
+          750 ml
+        </div>
+        <div class="precio">765.000
+          Precio
+        </div>
+        <button class="comprar">agregar al carrito</button>
+      </div>
+
+
+
+
+
+
+
+    </div>
+  </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
   <!-- Footer -->
   <footer class="footer">
     <p>Nombre del estudiante: Daniel</p>
     <p>Carrera: Ingeniería de Sistemas</p>
-    <p>Materia: contrucion pagina</html></p>
+    <p>Materia: contrucion pagina
   </footer>
 </body>
+
 </html>
